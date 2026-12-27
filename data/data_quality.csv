@@ -1,0 +1,7 @@
+issue,rows_affected,fix,rows_after
+UTC timestamps,102224,add 5h30m,340249
+City spellings,102359,map to 4 names,340249
+Duplicate orders,3702,keep one row per order_id,336547
+Test orders,900,drop,335647
+Refund rows (negative),10005,link to order by id without -R,335647
+Cancelled orders,8661,keep delivered only,316981
